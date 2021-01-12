@@ -24,9 +24,9 @@ In brief, here are a few (but not limited to) areas I wish to explore:
 
 * I want to explore and play with some optimisations that were all the rage way back when. Think Black Book. Are they relevant now? Could they/do they still work? I love being able to move up and down the abstraction ladder without any glass floors/ceilings.
 
-* I want to understand more about rendering. I also experiment with differing abstractions, design choices, and see first hand the effects of choosing one algorithm over the other. This is an engineering discipline after all, and engineering trade offs will have to be made. I want to make them knowing why, and what the consequences are.
+* I want to understand more about rendering. I also want to experiment with differing abstractions, design choices, and see first hand the effects of choosing one algorithm over the other. This is an engineering discipline after all, and engineering trade offs will have to be made. I want to make them knowing why, and what the consequences are.
 
-This is an itch that needs to be scratched, and I'm taking the biggest scratching stick I can get my hands on. I have taught mathematics in schools for years. I now want to apply it. This is the fun stuff. It's all math at the end of the day.
+This is an itch that needs to be scratched, and I'm taking the biggest scratching stick I can get my hands on. 
 
 I say this all the time to myself and in my teaching: One only needs to learn it once. :-)
 
